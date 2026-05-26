@@ -23,4 +23,4 @@
 
 ## 在线试玩
 
-访问：https://你的用户名.github.io/tank-battle
+访问：[https://song-jiang-bit.github.io/tank-battle](https://song-jiang-bit.github.io/tank-battle)
